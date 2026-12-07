@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kestrelmoss/eu-vat-validator",
+  "title": "EU VAT Validator (VIES)",
+  "description": "Validate EU VAT numbers via the official EU VIES service. Pay per call with your Apify token. MIT.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/evaluative_windbreak/eu-vat-validator-mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://evaluative-windbreak--eu-vat-validator-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token: your Apify API token",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
